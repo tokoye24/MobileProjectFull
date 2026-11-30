@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MobileProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dark_mint</item>
+        <item name="colorOnPrimary">@color/peach_colored</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/on_surface</item>
+        <item name="colorOnSurface">@color/light_mint</item>
+        <item name="android:statusBarColor">@color/on_surface</item>
+    </style>
+</resources>
